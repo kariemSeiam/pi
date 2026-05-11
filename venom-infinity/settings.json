@@ -1,0 +1,14 @@
+{
+  "provider": "zai",
+  "model": "zai/glm-5-turbo",
+  "thinking": "medium",
+  "packages": [
+    "npm:pi-subagents",
+    "npm:pi-mempalace"
+  ],
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 16384,
+    "keepRecentTokens": 20000
+  }
+}

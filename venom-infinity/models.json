@@ -1,0 +1,95 @@
+{
+  "customModels": [
+    {
+      "id": "zai/glm-5-turbo",
+      "name": "GLM-5 Turbo",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-5.1",
+      "name": "GLM-5.1",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-5",
+      "name": "GLM-5",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-4.7",
+      "name": "GLM-4.7",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 205000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-4.7-flash",
+      "name": "GLM-4.7 Flash (Free)",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-4.7-flashx",
+      "name": "GLM-4.7 FlashX",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 200000,
+      "maxOutputTokens": 128000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    },
+    {
+      "id": "zai/glm-4.5-air",
+      "name": "GLM-4.5 Air",
+      "provider": "zai",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "maxInputTokens": 131000,
+      "maxOutputTokens": 96000,
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "zai",
+      "zaiToolStream": true,
+      "maxTokensField": "max_completion_tokens"
+    }
+  ]
+}
